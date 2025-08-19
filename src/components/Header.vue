@@ -1,7 +1,7 @@
 <template>
   <div class="navbar bg-base-100 shadow-sm">
     <div class="flex-none">
-      <a class="btn btn-ghost text-xl">My App</a>
+      <a class="btn btn-ghost text-xl">SHOPIAH</a>
     </div>
     <div class="flex-1 flex gap-4 mr-6">
       <router-link
@@ -72,6 +72,8 @@ import { ref } from "vue";
 
 const routes = [
   { path: "/", label: "Home" },
+  { path: "/", label: "Product" },
+  { path: "/", label: "Galery" },
   { path: "/contact", label: "Contact" },
 ];
 

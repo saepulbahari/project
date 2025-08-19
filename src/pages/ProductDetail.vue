@@ -54,7 +54,7 @@ const isLoading = ref(true);
 const isError = ref(false);
 
 onMounted(() => {
-  fetch(`https://fakestoreapi.com/products/${props.id}`)
+  fetch(`https://api.escuelajs.co/api/v1/products/${props.id}`)
     .then((res) => res.json())
     .then((json) => {
       product.value = json;

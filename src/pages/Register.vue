@@ -66,7 +66,7 @@ const form = reactive({
 const isError = ref("");
 
 function handleRegister() {
-  fetch("https://fakestoreapi.com/users", {
+  fetch("https://api.escuelajs.co/api/v1/users", {
     method: "POST",
     headers: {
       "Content-Type": "application/json",

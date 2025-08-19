@@ -33,7 +33,7 @@ const products = ref([]);
 const isError = ref(false);
 
 onMounted(() => {
-  fetch("https://fakestoreapi.com/products")
+  fetch("https://api.escuelajs.co/api/v1/products")
     .then((response) => response.json())
     .then((data) => {
       products.value = data;
